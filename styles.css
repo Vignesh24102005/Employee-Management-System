@@ -1,0 +1,258 @@
+/* StaffPulse — Employee Management System Styles */
+:root {
+  --sidebar-width: 260px;
+  --sidebar-bg: #0f172a;
+  --sidebar-card-bg: rgba(255, 255, 255, 0.06);
+  --brand-primary: #4f46e5;
+  --brand-secondary: #06b6d4;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bs-tertiary-bg);
+  overflow-x: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+
+#sideNav .nav-link {
+  color: rgba(226, 232, 240, 0.78);
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 0.65rem 0.9rem;
+  transition: all 0.2s ease;
+}
+
+#sideNav .nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+#sideNav .nav-link.active {
+  background: linear-gradient(135deg, var(--brand-primary), #6366f1);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+}
+
+.sidebar-card {
+  background: var(--sidebar-card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.25);
+  color: #c7d2fe;
+  font-weight: 700;
+  font-size: 0.78rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Topbar */
+.topbar {
+  background-color: var(--bs-body-bg);
+  z-index: 1020;
+}
+
+.top-search {
+  width: 240px;
+}
+
+/* Cards */
+.card {
+  border-radius: 14px;
+}
+
+.stat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.08) !important;
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+}
+
+/* Employee Avatars */
+.emp-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* Status Badges */
+.status-badge {
+  font-weight: 600;
+  font-size: 0.74rem;
+  padding: 0.35em 0.7em;
+  border-radius: 999px;
+}
+
+.status-active {
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #059669;
+}
+
+.status-on-leave {
+  background-color: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+}
+
+.status-probation {
+  background-color: rgba(59, 130, 246, 0.14);
+  color: #1d4ed8;
+}
+
+.status-inactive {
+  background-color: rgba(100, 116, 139, 0.18);
+  color: #475569;
+}
+
+[data-bs-theme="dark"] .status-active {
+  color: #34d399;
+}
+
+[data-bs-theme="dark"] .status-on-leave {
+  color: #fbbf24;
+}
+
+[data-bs-theme="dark"] .status-probation {
+  color: #60a5fa;
+}
+
+[data-bs-theme="dark"] .status-inactive {
+  color: #cbd5e1;
+}
+
+/* Modals */
+.modal-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.profile-banner {
+  background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+}
+
+.profile-avatar-lg {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.22);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.delete-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.empty-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--bs-secondary-bg);
+  color: var(--bs-secondary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+/* Tables */
+.table > :not(caption) > * > * {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+/* Department cards */
+.dept-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.dept-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.09) !important;
+}
+
+/* Subtle progress bars */
+.progress {
+  height: 8px;
+  border-radius: 999px;
+}
